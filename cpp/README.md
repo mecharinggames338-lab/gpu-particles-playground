@@ -8,14 +8,14 @@
 
 ## 🌐 Демо в браузере — GitHub Pages
 
-Живое демо доступно на [GitHub Pages](https://mecharinggames338-lab.github.io/gpu-particles-playground/particles.html)
-(файл [`particles.html`](../particles.html) в корне репозитория) — браузерная версия симуляции
+Живое демо доступно на [GitHub Pages](https://mecharinggames338-lab.github.io/gpu-particles-playground/)
+(файл [`index.html`](../index.html) в корне репозитория) — браузерная версия симуляции
 на **Three.js + WebGL2**, опубликованная через GitHub Pages.
 
 > ⚠️ **HTML-версия упрощена по сравнению с C++-версией.** Это не порт, а лёгкая демонстрация для веба.
 > Отличия по сравнению с нативной версией:
 >
-> | | C++-версия | HTML-версия (`particles.html`) |
+> | | C++-версия | HTML-версия (`index.html`) |
 > | --- | --- | --- |
 > | Физика | OpenGL 4.5 compute shaders + SSBO | Three.js / WebGL2, GPU ping-pong текстуры |
 > | Частиц | 1 000 000 (до 3 000 000) | 50 000 |
