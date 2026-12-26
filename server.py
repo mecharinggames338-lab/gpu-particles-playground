@@ -2,7 +2,7 @@ import http.server
 import socketserver
 import os
 
-os.chdir(r'c:\dev\gogg')
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 PORT = 8765
 
 class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
