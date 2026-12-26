@@ -12,6 +12,7 @@
 | [`cpp/`](cpp/README.md) | C++20 · OpenGL 4.5 · GLFW · Dear ImGui · miniaudio | **1 000 000 частиц**: физика целиком в compute-шейдерах (SSBO), HDR Bloom с тонмаппингом ACES, аудио-реактивность, чёрные дыры с N-Body-динамикой |
 | [`vulkan/`](vulkan/README.md) | C++20 · Vulkan 1.3 · VMA · GLFW · Dear ImGui · miniaudio · shaderc | Порт той же системы на Vulkan: dynamic rendering, Synchronization2, компиляция GLSL → SPIR-V на этапе сборки |
 | [`index.html`](index.html) + [`server.py`](server.py) | Vanilla JS · Python | **TechStore** — демо интернет-магазина гаджетов одним HTML-файлом: каталог, поиск, категории, корзина, добавление товаров, оформление заказа, сохранение в localStorage |
+| [`particles.html`](particles.html) | Three.js · WebGL2 | **Веб-демо GPU-частиц**: 50 000 частиц в браузере (упрощённая версия C++-симуляции), живое демо на GitHub Pages |
 
 ## GPU-частицы
 
@@ -62,11 +63,17 @@ python server.py
 # откройте http://localhost:8765
 ```
 
+## Живое демо (GitHub Pages)
+
+- **TechStore**: <https://mecharinggames338-lab.github.io/gpu-particles-playground/>
+- **GPU-частицы в браузере** (Three.js/WebGL2): <https://mecharinggames338-lab.github.io/gpu-particles-playground/particles.html>
+
 ## Структура репозитория
 
 ```
 .
 ├── index.html              # TechStore — демо магазина одним файлом
+├── particles.html          # веб-демо GPU-частиц (Three.js/WebGL2) для GitHub Pages
 ├── server.py               # локальный сервер TechStore (порт 8765, no-cache)
 ├── cpp/                    # GPU-частицы на OpenGL 4.5
 │   ├── src/main.cpp        # окно, шейдеры, камера, ImGui
